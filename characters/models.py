@@ -17,7 +17,7 @@ class Character(models.Model):
     name = models.CharField(max_length=255)
     status = models.CharField(max_length=50, choices=StatusChoices.choices)
     species = models.CharField(max_length=255)
-    genus = models.CharField(max_length=50, choices=GenderChoices.choices)
+    gender = models.CharField(max_length=50, choices=GenderChoices.choices)
     image = models.URLField(max_length=255, unique=True)
 
     def __str__(self):
